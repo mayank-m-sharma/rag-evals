@@ -1,0 +1,1 @@
+This is a learning project. Write boilerplate freely. For chunking, retrieval, prompts and evals, ask for my approach first and critique it before writing code. Don't add features I haven't asked for. - (format this part better once you start editing this file)
